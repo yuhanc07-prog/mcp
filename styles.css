@@ -4,15 +4,21 @@
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 :root {
   --bg: #f4f5f7;
   --surface: #ffffff;
 =======
+=======
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
 /* 淺色(預設)配色 */
 :root {
   --bg: #f4f5f7;
   --surface: #ffffff;
   --surface-alt: #f4f5f7;
+<<<<<<< HEAD
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
+=======
 >>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
   --text: #1f2328;
   --text-muted: #656d76;
@@ -21,7 +27,10 @@
   --accent-hover: #1a7f37;
   --danger: #cf222e;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
   --danger-soft: rgba(207, 34, 46, 0.1);
   --shadow: rgba(0, 0, 0, 0.08);
 }
@@ -57,6 +66,9 @@
   --danger: #f85149;
   --danger-soft: rgba(248, 81, 73, 0.15);
   --shadow: rgba(0, 0, 0, 0.4);
+<<<<<<< HEAD
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
+=======
 >>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
 }
 
@@ -81,6 +93,7 @@ body {
   border-radius: 12px;
   padding: 24px;
 <<<<<<< HEAD
+<<<<<<< HEAD
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
@@ -89,6 +102,8 @@ h1 {
   font-size: 1.5rem;
   text-align: center;
 =======
+=======
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
   box-shadow: 0 1px 3px var(--shadow);
 }
 
@@ -122,6 +137,9 @@ h1 {
 
 .btn-theme:hover {
   border-color: var(--accent);
+<<<<<<< HEAD
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
+=======
 >>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
 }
 
@@ -130,7 +148,11 @@ h1 {
   display: flex;
   gap: 8px;
 <<<<<<< HEAD
+<<<<<<< HEAD
   margin-bottom: 20px;
+=======
+  margin-bottom: 16px;
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
 =======
   margin-bottom: 16px;
 >>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
@@ -168,7 +190,10 @@ h1 {
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
 /* ---------- 篩選按鈕 ---------- */
 .filters {
   display: flex;
@@ -197,6 +222,9 @@ h1 {
   border-color: var(--accent);
 }
 
+<<<<<<< HEAD
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
+=======
 >>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
 /* ---------- 清單 ---------- */
 .todo-list {
@@ -214,7 +242,11 @@ h1 {
   gap: 10px;
   padding: 10px 12px;
 <<<<<<< HEAD
+<<<<<<< HEAD
   background: var(--bg);
+=======
+  background: var(--surface-alt);
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
 =======
   background: var(--surface-alt);
 >>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
@@ -256,7 +288,11 @@ h1 {
 
 .btn-delete:hover {
 <<<<<<< HEAD
+<<<<<<< HEAD
   background: rgba(207, 34, 46, 0.1);
+=======
+  background: var(--danger-soft);
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
 =======
   background: var(--danger-soft);
 >>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
@@ -298,12 +334,18 @@ h1 {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
   .app-header {
     flex-direction: column;
     align-items: stretch;
   }
 
+<<<<<<< HEAD
+>>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
+=======
 >>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
   .todo-form {
     flex-direction: column;
