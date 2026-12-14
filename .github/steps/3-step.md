@@ -80,6 +80,7 @@ graph LR
 點 **Start**。成功的話那排字會變成 **Running | Stop | Restart** 之類的狀態。
 
 <!-- 📸 TODO 截圖:mcp-start-codelens.png — mcp.json 上方的 Start CodeLens -->
+![alt text](image.png)
 
 > 🤷 **沒看到 Start?** 試試:命令面板(<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>)→ 輸入 `MCP: List Servers` → 選 `microsoft-learn` → **Start Server**。
 
@@ -149,6 +150,7 @@ Do not change any files yet — just report back.
 在 `"github"` 那一行上方點 **Start**。這次 VS Code 會跳出 **GitHub 授權**的對話框 → 按 **Allow / 允許**,可能會開瀏覽器讓你確認一次。
 
 <!-- 📸 TODO 截圖:mcp-github-oauth.png — VS Code 的 GitHub 授權對話框 -->
+![alt text](image-1.png)
 
 #### 3. 讓 agent 讀你的 repo
 
