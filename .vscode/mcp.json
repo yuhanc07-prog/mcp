@@ -3,7 +3,7 @@
     "microsoft-learn": {
       "type": "http",
       "url": "https://learn.microsoft.com/api/mcp"
-<<<<<<< HEAD
+
     },
     "github": {
       "type": "http",
@@ -11,8 +11,3 @@
     }
   }
 }
-=======
-    }
-  }
-}
->>>>>>> 8228202 (step 2: 加上深色模式與篩選,並練習還原)
