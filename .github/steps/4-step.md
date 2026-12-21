@@ -161,6 +161,7 @@ git push -u origin fix/issue-${input:issueNumber}
 6. **打開它給你的 PR 網址** 🎉
 
 <!-- 📸 TODO 截圖:agentic-workflow-pr.png — agent 自動建立的 PR 頁面 -->
+![alt text](image-2.png)
 
 > ### 🏆 停下來想一下你剛剛做了什麼
 > 你寫了**一份 Markdown 檔**,然後打了**一行指令**。
