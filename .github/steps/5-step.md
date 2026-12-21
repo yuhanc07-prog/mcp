@@ -73,6 +73,7 @@ Step 4 讓 AI 幫你開了一個 PR,現在把它合併掉。
 5. 打開它 —— **你的待辦清單 App 現在是一個任何人都能開的網站了。**
 
 <!-- 📸 TODO 截圖:enable-pages.png — Settings → Pages 的設定畫面 -->
+![alt text](image-3.png)
 
 > 💡 這個網址可以直接放進履歷、LinkedIn、個人網站。**它是你今天做出來的東西,不是別人的教學範例。**
 
