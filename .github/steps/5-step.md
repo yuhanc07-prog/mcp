@@ -68,7 +68,7 @@ Step 4 讓 AI 幫你開了一個 PR,現在把它合併掉。
 3. **Branch** 選 `main`、資料夾選 `/ (root)` → 按 **Save**
 4. 等 1 – 2 分鐘,重新整理該頁,上方會出現你的網址:
    ```
-   https://<你的帳號>.github.io/<你的repo名稱>/
+   https://yuhanc07-prog.github.io/mcp/
    ```
 5. 打開它 —— **你的待辦清單 App 現在是一個任何人都能開的網站了。**
 
